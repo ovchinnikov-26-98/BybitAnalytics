@@ -1,0 +1,13 @@
+bin/
+obj/
+Logs/
+*.log
+*.FileListAbsolute.txt
+*.user
+*.vs/
+/buildtmp/
+/src/**/Logs/
+/src/**/bin/
+/src/**/obj/
+/src/**/appsettings.Development.json
+
